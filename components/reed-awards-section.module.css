@@ -1,0 +1,10 @@
+.context a {
+  color: #d5dae4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.context a:hover,
+.context a:focus-visible {
+  color: #fff;
+}

@@ -2,6 +2,7 @@
 
 import { GlowWord } from '@/components/glow-word';
 import { ViewportVideo } from '@/components/viewport-video';
+import styles from './reed-awards-section.module.css';
 
 type Props = {
   video: string;
@@ -33,6 +34,22 @@ export function ReedAwardsSection({ video, videoPoster }: Props) {
           <div className="reed-detail-stack">
             <p>
               My design work for the campaign included packaging, social graphics, and print material.
+            </p>
+            <p className={styles.context}>
+              Previous winners of the same campaign award include{' '}
+              <a href="https://campaignsandelections.com/awards/reed-awards/2025-reed-award-winners/" target="_blank" rel="noreferrer">
+                Claudia Sheinbaum&apos;s Mexican presidential campaign (2025)
+              </a>{' '}
+              and{' '}
+              <a href="https://campaignsandelections.com/awards/reed-awards/2018-reed-award-winners/" target="_blank" rel="noreferrer">
+                NATO&apos;s &ldquo;We Are NATO&rdquo; campaign (2018)
+              </a>.
+            </p>
+            <p className={styles.context}>
+              Across the wider Reed Awards,{' '}
+              <a href="https://campaignsandelections.com/awards/reed-awards/2025-reed-award-winners/" target="_blank" rel="noreferrer">
+                Kamala Harris&apos;s 2024 campaign won Best Online Video for Presidential Campaign in 2025
+              </a>.
             </p>
           </div>
         </div>
